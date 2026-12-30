@@ -44,6 +44,25 @@ Each piece has DataMatrix codes on its base. In the 18 test photos, the program 
 - **University of São Paulo**, BSc in Computer Science, 2021 to 2026
 - **Eötvös Loránd University**, Budapest, exchange semester, 2024
 
-**Tools I use:** Java, Quarkus, Spring Boot, Python, OpenCV, TypeScript, Angular, Flutter, PostgreSQL, MySQL, Docker, Kubernetes, AWS, Linux.
-
 **Languages:** Portuguese (native), English (advanced), German (intermediate).
+
+## Tools
+
+<p>
+  <img src="assets/icons/java.svg" width="44" alt="Java" title="Java">
+  <img src="assets/icons/quarkus.svg" width="44" alt="Quarkus" title="Quarkus">
+  <img src="assets/icons/spring.svg" width="44" alt="Spring Boot" title="Spring Boot">
+  <img src="assets/icons/python.svg" width="44" alt="Python" title="Python">
+  <img src="assets/icons/opencv.svg" width="44" alt="OpenCV" title="OpenCV">
+  <img src="assets/icons/cpp.svg" width="44" alt="C++" title="C++">
+  <img src="assets/icons/typescript.svg" width="44" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/angular.svg" width="44" alt="Angular" title="Angular">
+  <img src="assets/icons/flutter.svg" width="44" alt="Flutter" title="Flutter">
+  <img src="assets/icons/postgresql.svg" width="44" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/icons/mysql.svg" width="44" alt="MySQL" title="MySQL">
+  <img src="assets/icons/docker.svg" width="44" alt="Docker" title="Docker">
+  <img src="assets/icons/kubernetes.svg" width="44" alt="Kubernetes" title="Kubernetes">
+  <img src="assets/icons/aws.svg" width="44" alt="AWS" title="AWS">
+  <img src="assets/icons/linux.svg" width="44" alt="Linux" title="Linux">
+  <img src="assets/icons/bash.svg" width="44" alt="Bash" title="Bash">
+</p>
